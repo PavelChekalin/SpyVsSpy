@@ -1,0 +1,10 @@
+# Godot
+.godot/
+build/
+*.exe
+*.pck
+*.tmp
+
+# Проверки и служебное
+_inspect/
+*.log
