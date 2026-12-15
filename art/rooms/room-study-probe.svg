@@ -1,0 +1,402 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<defs>
+  <linearGradient id="wallGrad" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#5d6752"/>
+    <stop offset="1" stop-color="#3a4433"/>
+  </linearGradient>
+  <linearGradient id="floorGrad" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#55341b"/>
+    <stop offset="0.5" stop-color="#734a26"/>
+    <stop offset="1" stop-color="#8a5a33"/>
+  </linearGradient>
+  <linearGradient id="woodGrad" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#7a4e2a"/>
+    <stop offset="1" stop-color="#4c2e17"/>
+  </linearGradient>
+  <linearGradient id="woodTopGrad" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#a06a38"/>
+    <stop offset="1" stop-color="#7a4b23"/>
+  </linearGradient>
+  <linearGradient id="goldGrad" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#f4d581"/>
+    <stop offset="0.5" stop-color="#d6a541"/>
+    <stop offset="1" stop-color="#9c6f24"/>
+  </linearGradient>
+  <linearGradient id="steelGrad" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#565c62"/>
+    <stop offset="0.35" stop-color="#8d949a"/>
+    <stop offset="0.7" stop-color="#60666c"/>
+    <stop offset="1" stop-color="#3d4247"/>
+  </linearGradient>
+  <linearGradient id="steelDoorGrad" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#767d84"/>
+    <stop offset="1" stop-color="#4e545a"/>
+  </linearGradient>
+  <linearGradient id="shadeGrad" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#ffe9b0"/>
+    <stop offset="1" stop-color="#d9b060"/>
+  </linearGradient>
+  <linearGradient id="lampGrad" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#3f8f61"/>
+    <stop offset="1" stop-color="#1c4f34"/>
+  </linearGradient>
+  <linearGradient id="portraitBg" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#93a795"/>
+    <stop offset="1" stop-color="#5f7365"/>
+  </linearGradient>
+  <pattern id="pinstripe" width="30" height="30" patternUnits="userSpaceOnUse">
+    <path d="M29 0V30" stroke="#000000" stroke-opacity="0.16" stroke-width="2"/>
+    <path d="M14 0V30" stroke="#ffffff" stroke-opacity="0.05" stroke-width="1"/>
+  </pattern>
+  <radialGradient id="warmGlow" cx="0.5" cy="0.5" r="0.5">
+    <stop offset="0" stop-color="#ffe39a" stop-opacity="0.55"/>
+    <stop offset="0.55" stop-color="#ffcf70" stop-opacity="0.18"/>
+    <stop offset="1" stop-color="#ffcf70" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="lampGlow" cx="0.5" cy="0.5" r="0.5">
+    <stop offset="0" stop-color="#ffe9a8" stop-opacity="0.75"/>
+    <stop offset="0.5" stop-color="#ffd97a" stop-opacity="0.25"/>
+    <stop offset="1" stop-color="#ffd97a" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="vignette" cx="0.5" cy="0.45" r="0.78">
+    <stop offset="0" stop-color="#000000" stop-opacity="0"/>
+    <stop offset="0.6" stop-color="#000000" stop-opacity="0"/>
+    <stop offset="1" stop-color="#000000" stop-opacity="0.45"/>
+  </radialGradient>
+  <clipPath id="floorClip">
+    <polygon points="300,470 980,470 1280,720 0,720"/>
+  </clipPath>
+  <clipPath id="bookcaseClip">
+    <polygon points="205,139.5 292,149.9 292,468.9 205,539.4"/>
+  </clipPath>
+  <clipPath id="mapClip">
+    <polygon points="992,155 1068,145 1068,359 992,331"/>
+  </clipPath>
+  <clipPath id="portraitClip">
+    <rect x="570" y="130" width="140" height="120"/>
+  </clipPath>
+
+  <g id="sconce">
+    <circle cx="0" cy="-12" r="80" fill="url(#warmGlow)"/>
+    <rect x="-7" y="22" width="14" height="30" rx="5" fill="url(#goldGrad)" stroke="#5e4218" stroke-width="2"/>
+    <path d="M0 22V4" stroke="#d6a541" stroke-width="4" stroke-linecap="round"/>
+    <path d="M-22 0 L22 0 L14 -26 L-14 -26 Z" fill="url(#shadeGrad)" stroke="#5e4218" stroke-width="2" stroke-linejoin="round"/>
+    <ellipse cx="0" cy="0" rx="22" ry="4" fill="#e6cf9a" stroke="#5e4218" stroke-width="1.5"/>
+    <rect x="-14" y="-29" width="28" height="4" rx="2" fill="#c79a45"/>
+    <path d="M-19 -8 H19" stroke="#b98a3d" stroke-width="1.5" opacity="0.7"/>
+  </g>
+
+  <g id="doorLeft">
+    <polygon points="42,80 196,108.6 196,549.2 42,675" fill="#2b1d11" stroke="#150e08" stroke-width="3" stroke-linejoin="round"/>
+    <polygon points="55,121.7 185,137.2 185,535.2 55,634.7" fill="url(#woodGrad)" stroke="#1b120a" stroke-width="3" stroke-linejoin="round"/>
+    <polygon points="70,173.5 170,176.5 170,320.5 70,348.4" fill="#5a381d" stroke="#2a1a0e" stroke-width="2.5"/>
+    <polygon points="70,383.3 170,349.3 170,505.6 70,573.2" fill="#5a381d" stroke="#2a1a0e" stroke-width="2.5"/>
+    <path d="M78 186 L162 188" stroke="#8a5a30" stroke-width="2" opacity="0.6"/>
+    <path d="M78 392 L162 362" stroke="#8a5a30" stroke-width="2" opacity="0.6"/>
+    <rect x="64" y="470" width="10" height="26" rx="3" fill="url(#goldGrad)" stroke="#5e4218" stroke-width="1.5"/>
+    <circle cx="111" cy="396" r="6" fill="url(#goldGrad)" stroke="#5e4218" stroke-width="1.5"/>
+    <rect x="172" y="250" width="6" height="18" rx="2" fill="#b8934a" stroke="#5e4218" stroke-width="1"/>
+    <rect x="172" y="480" width="6" height="18" rx="2" fill="#b8934a" stroke="#5e4218" stroke-width="1"/>
+  </g>
+</defs>
+
+<!-- ceiling -->
+<rect x="0" y="0" width="1280" height="720" fill="#15110c"/>
+<polygon points="0,0 300,90 980,90 1280,0" fill="#262019"/>
+<g clip-path="none" stroke="#16120d" stroke-width="4" opacity="0.8">
+  <path d="M0 22 H1280"/>
+  <path d="M0 47 H1280"/>
+  <path d="M0 70 H1280"/>
+</g>
+
+<!-- floor -->
+<g clip-path="url(#floorClip)">
+  <rect x="0" y="470" width="1280" height="250" fill="url(#floorGrad)"/>
+  <polygon points="300,470 380,470 -84,720 -307,720" fill="#ffffff" opacity="0.035"/>
+  <polygon points="460,470 540,470 362,720 139,720" fill="#000000" opacity="0.05"/>
+  <polygon points="620,470 700,470 807,720 584,720" fill="#ffffff" opacity="0.035"/>
+  <polygon points="780,470 860,470 1253,720 1030,720" fill="#000000" opacity="0.05"/>
+  <polygon points="940,470 980,470 1587,720 1476,720" fill="#ffffff" opacity="0.035"/>
+  <g stroke="#3b2312" stroke-width="2.5" opacity="0.85" fill="none">
+    <path d="M300,470 L-307,720"/>
+    <path d="M380,470 L-84,720"/>
+    <path d="M460,470 L139,720"/>
+    <path d="M540,470 L362,720"/>
+    <path d="M620,470 L584,720"/>
+    <path d="M700,470 L807,720"/>
+    <path d="M780,470 L1030,720"/>
+    <path d="M860,470 L1253,720"/>
+    <path d="M940,470 L1476,720"/>
+    <path d="M500,470 L257,720" opacity="0.5"/>
+    <path d="M660,470 L691,720" opacity="0.5"/>
+    <path d="M820,470 L1125,720" opacity="0.5"/>
+  </g>
+  <g stroke="#3b2312" stroke-width="2" opacity="0.7">
+    <path d="M294 495 H986"/>
+    <path d="M286 526 H994"/>
+    <path d="M276 563 H1004"/>
+    <path d="M264 607 H1016"/>
+    <path d="M248 660 H1032"/>
+  </g>
+  <path d="M300,470 L980,470" stroke="#2a1a0e" stroke-width="6"/>
+</g>
+
+<!-- far wall -->
+<rect x="300" y="90" width="680" height="380" fill="url(#wallGrad)"/>
+<rect x="300" y="90" width="680" height="380" fill="url(#pinstripe)"/>
+<rect x="300" y="90" width="680" height="12" fill="#2a231a"/>
+<rect x="300" y="90" width="680" height="4" fill="#ffd98c" opacity="0.18"/>
+
+<!-- left wall -->
+<polygon points="0,0 300,90 300,470 0,720" fill="url(#wallGrad)"/>
+<polygon points="0,0 300,90 300,470 0,720" fill="url(#pinstripe)"/>
+<polygon points="0,0 300,90 300,102 0,16" fill="#2a231a"/>
+<polygon points="0,696 300,458 300,470 0,720" fill="#2a1d12"/>
+
+<!-- right wall -->
+<polygon points="1280,0 980,90 980,470 1280,720" fill="url(#wallGrad)"/>
+<polygon points="1280,0 980,90 980,470 1280,720" fill="url(#pinstripe)"/>
+<polygon points="1280,0 980,90 980,102 1280,16" fill="#2a231a"/>
+<polygon points="1280,696 980,458 980,470 1280,720" fill="#2a1d12"/>
+
+<!-- wainscot on far wall -->
+<rect x="300" y="404" width="680" height="66" fill="#4d3622"/>
+<rect x="300" y="398" width="680" height="10" fill="#6a4a2c" stroke="#2a1b10" stroke-width="2"/>
+<g stroke="#2e2014" stroke-width="2" opacity="0.6">
+  <path d="M370 408 V458"/><path d="M440 408 V458"/><path d="M510 408 V458"/>
+  <path d="M580 408 V458"/><path d="M650 408 V458"/><path d="M720 408 V458"/>
+  <path d="M790 408 V458"/><path d="M860 408 V458"/><path d="M930 408 V458"/>
+</g>
+<rect x="300" y="458" width="680" height="12" fill="#2a1d12"/>
+
+<!-- left wall bookcase -->
+<g>
+  <polygon points="205,139.5 292,149.9 292,468.9 205,539.4" fill="#4a2f1a" stroke="#1f140b" stroke-width="4" stroke-linejoin="round"/>
+  <g clip-path="url(#bookcaseClip)">
+    <!-- compartment 1 -->
+    <rect x="208" y="173" width="11" height="38" fill="#7a3b2e" stroke="#1c130c" stroke-width="1.5"/>
+    <rect x="220" y="167" width="10" height="44" fill="#2e5d52" stroke="#1c130c" stroke-width="1.5"/>
+    <rect x="231" y="175" width="8" height="36" fill="#b9862f" stroke="#1c130c" stroke-width="1.5"/>
+    <rect x="240" y="169" width="14" height="42" fill="#3c4f78" stroke="#1c130c" stroke-width="1.5"/>
+    <rect x="255" y="171" width="8" height="40" fill="#8a5a2e" stroke="#1c130c" stroke-width="1.5"/>
+    <rect x="264" y="165" width="14" height="46" fill="#6b3d6f" stroke="#1c130c" stroke-width="1.5"/>
+    <rect x="279" y="173" width="10" height="38" fill="#456b3a" stroke="#1c130c" stroke-width="1.5"/>
+    <!-- compartment 2 -->
+    <rect x="208" y="237" width="10" height="44" fill="#3c4f78" stroke="#1c130c" stroke-width="1.5"/>
+    <rect x="219" y="240" width="10" height="40" fill="#b9862f" stroke="#1c130c" stroke-width="1.5"/>
+    <rect x="230" y="229" width="10" height="48" fill="#7a3b2e" stroke="#1c130c" stroke-width="1.5"/>
+    <rect x="241" y="233" width="9" height="42" fill="#2e5d52" stroke="#1c130c" stroke-width="1.5"/>
+    <rect x="251" y="226" width="11" height="46" fill="#8a5a2e" stroke="#1c130c" stroke-width="1.5"/>
+    <rect x="263" y="230" width="11" height="40" fill="#6b3d6f" stroke="#1c130c" stroke-width="1.5"/>
+    <rect x="275" y="223" width="13" height="44" fill="#456b3a" stroke="#1c130c" stroke-width="1.5"/>
+    <!-- compartment 3 -->
+    <rect x="208" y="304" width="12" height="48" fill="#b9862f" stroke="#1c130c" stroke-width="1.5"/>
+    <rect x="221" y="305" width="10" height="42" fill="#2e5d52" stroke="#1c130c" stroke-width="1.5"/>
+    <rect x="232" y="293" width="10" height="50" fill="#7a3b2e" stroke="#1c130c" stroke-width="1.5"/>
+    <rect x="243" y="295" width="10" height="44" fill="#3c4f78" stroke="#1c130c" stroke-width="1.5"/>
+    <rect x="254" y="288" width="12" height="46" fill="#8a5a2e" stroke="#1c130c" stroke-width="1.5"/>
+    <rect x="267" y="290" width="10" height="40" fill="#6b3d6f" stroke="#1c130c" stroke-width="1.5"/>
+    <rect x="278" y="282" width="11" height="44" fill="#456b3a" stroke="#1c130c" stroke-width="1.5"/>
+    <!-- compartment 4 -->
+    <rect x="208" y="370" width="12" height="52" fill="#2e5d52" stroke="#1c130c" stroke-width="1.5"/>
+    <rect x="221" y="370" width="10" height="46" fill="#7a3b2e" stroke="#1c130c" stroke-width="1.5"/>
+    <rect x="232" y="356" width="10" height="54" fill="#b9862f" stroke="#1c130c" stroke-width="1.5"/>
+    <rect x="243" y="356" width="10" height="48" fill="#3c4f78" stroke="#1c130c" stroke-width="1.5"/>
+    <rect x="254" y="348" width="11" height="50" fill="#8a5a2e" stroke="#1c130c" stroke-width="1.5"/>
+    <rect x="266" y="347" width="11" height="44" fill="#6b3d6f" stroke="#1c130c" stroke-width="1.5"/>
+    <rect x="278" y="336" width="11" height="48" fill="#456b3a" stroke="#1c130c" stroke-width="1.5"/>
+    <!-- compartment 5 -->
+    <rect x="208" y="472" width="13" height="60" fill="#7a3b2e" stroke="#1c130c" stroke-width="1.5"/>
+    <rect x="222" y="468" width="10" height="54" fill="#456b3a" stroke="#1c130c" stroke-width="1.5"/>
+    <rect x="233" y="450" width="11" height="62" fill="#8a5a2e" stroke="#1c130c" stroke-width="1.5"/>
+    <rect x="245" y="447" width="10" height="56" fill="#3c4f78" stroke="#1c130c" stroke-width="1.5"/>
+    <rect x="256" y="435" width="12" height="58" fill="#b9862f" stroke="#1c130c" stroke-width="1.5"/>
+    <rect x="269" y="434" width="10" height="50" fill="#6b3d6f" stroke="#1c130c" stroke-width="1.5"/>
+    <rect x="280" y="420" width="10" height="54" fill="#2e5d52" stroke="#1c130c" stroke-width="1.5"/>
+    <!-- spine bands -->
+    <g fill="#d9b060" opacity="0.75">
+      <rect x="264" y="170" width="14" height="3"/><rect x="240" y="174" width="14" height="3"/>
+      <rect x="232" y="361" width="10" height="3"/><rect x="256" y="440" width="12" height="3"/>
+      <rect x="208" y="477" width="13" height="3"/><rect x="278" y="341" width="11" height="3"/>
+    </g>
+  </g>
+  <!-- shelves -->
+  <g stroke="#6a4a2c" stroke-width="6" stroke-linecap="round">
+    <path d="M205 211.5 L292 207.3"/>
+    <path d="M205 283.5 L292 264.7"/>
+    <path d="M205 355.4 L292 322.2"/>
+    <path d="M205 427.4 L292 379.6"/>
+  </g>
+  <g stroke="#2a1a0e" stroke-width="2" opacity="0.8">
+    <path d="M205 214.5 L292 210.3"/>
+    <path d="M205 286.5 L292 267.7"/>
+    <path d="M205 358.4 L292 325.2"/>
+    <path d="M205 430.4 L292 382.6"/>
+  </g>
+</g>
+
+<!-- right wall map -->
+<g>
+  <polygon points="988,152 1084,140 1084,376 988,346" fill="#000000" opacity="0.28"/>
+  <polygon points="982,146 1078,134 1078,370 982,340" fill="url(#goldGrad)" stroke="#5e4218" stroke-width="3" stroke-linejoin="round"/>
+  <polygon points="992,155 1068,145 1068,359 992,331" fill="#cdbb8c" stroke="#5e4218" stroke-width="2"/>
+  <g clip-path="url(#mapClip)">
+    <path d="M998 180 C1010 172 1028 176 1034 190 C1038 200 1030 210 1022 214 C1014 222 1010 236 1004 240 C998 232 996 210 995 196 Z" fill="#7f8b48" stroke="#5d6a33" stroke-width="2"/>
+    <path d="M1022 242 C1030 244 1034 258 1030 272 C1028 288 1020 300 1014 308 C1008 298 1008 280 1012 266 C1014 256 1016 248 1022 242 Z" fill="#7f8b48" stroke="#5d6a33" stroke-width="2"/>
+    <path d="M1040 172 C1052 168 1064 172 1064 184 C1062 196 1048 198 1042 192 C1038 184 1038 178 1040 172 Z" fill="#7f8b48" stroke="#5d6a33" stroke-width="2"/>
+    <path d="M1046 204 C1058 202 1064 212 1062 226 C1060 244 1052 258 1046 266 C1040 252 1038 234 1040 220 Z" fill="#7f8b48" stroke="#5d6a33" stroke-width="2"/>
+    <path d="M1058 176 C1072 170 1080 180 1076 194 C1072 204 1060 206 1054 198 C1050 190 1052 182 1058 176 Z" fill="#7f8b48" stroke="#5d6a33" stroke-width="2"/>
+    <ellipse cx="1058" cy="302" rx="12" ry="8" fill="#7f8b48" stroke="#5d6a33" stroke-width="2"/>
+    <g stroke="#a8945f" stroke-width="1.5" opacity="0.6" fill="none">
+      <path d="M992 200 C1020 208 1040 208 1068 200"/>
+      <path d="M992 240 C1020 248 1040 248 1068 240"/>
+      <path d="M992 285 C1020 293 1040 293 1068 285"/>
+    </g>
+    <g stroke="#8a6b2f" stroke-width="2" fill="none">
+      <circle cx="1054" cy="326" r="8"/><path d="M1054 316 V336 M1044 326 H1064"/>
+    </g>
+  </g>
+  <polygon points="992,155 1068,145 1068,359 992,331" fill="none" stroke="#5e4218" stroke-width="2"/>
+</g>
+
+<!-- plant -->
+<g>
+  <g fill="#3f6b3d" stroke="#1f3a22" stroke-width="2.5" stroke-linejoin="round">
+    <path d="M360 424 C340 394 320 364 306 334 C330 344 352 376 360 424 Z"/>
+    <path d="M360 424 C344 384 332 344 332 304 C352 334 362 379 368 424 Z" fill="#4a7a44"/>
+    <path d="M360 424 C360 379 364 334 374 292 C384 334 380 379 372 424 Z" fill="#35603a"/>
+    <path d="M360 424 C380 384 396 354 412 326 C402 366 385 398 368 424 Z" fill="#4a7a44"/>
+    <path d="M360 424 C392 400 416 388 440 382 C420 406 392 418 366 428 Z" fill="#35603a"/>
+    <path d="M360 424 C330 404 300 396 276 394 C302 416 330 428 356 432 Z" fill="#4a7a44"/>
+    <path d="M360 424 C352 398 348 374 350 350 C362 370 368 394 370 424 Z" fill="#5a8a4e"/>
+    <path d="M360 424 C370 396 382 372 398 352 C392 382 378 408 366 426 Z"/>
+  </g>
+  <path d="M324 420 H396 V432 H324 Z" fill="#a55a38" stroke="#4a2415" stroke-width="3" rx="4"/>
+  <path d="M330 432 H390 L382 484 H338 Z" fill="#8a462a" stroke="#4a2415" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M340 440 H380" stroke="#b26a44" stroke-width="2" opacity="0.7"/>
+  <ellipse cx="360" cy="485" rx="30" ry="7" fill="#000000" opacity="0.22"/>
+</g>
+
+<!-- portrait -->
+<g transform="translate(0,-10)">
+  <rect x="563" y="118" width="174" height="154" fill="#000000" opacity="0.25"/>
+  <rect x="560" y="120" width="160" height="140" fill="url(#goldGrad)" stroke="#5e4218" stroke-width="3"/>
+  <rect x="570" y="130" width="140" height="120" fill="url(#portraitBg)" stroke="#5e4218" stroke-width="2"/>
+  <g clip-path="url(#portraitClip)">
+    <path d="M585 250 C588 226 612 214 630 210 L640 228 L650 210 C668 214 692 226 695 250 Z" fill="#1c211d"/>
+    <path d="M630 211 L640 232 L650 211 Z" fill="#e7e1cf"/>
+    <path d="M638 214 L642 214 L643 232 L640 240 L637 232 Z" fill="#6b2626"/>
+    <rect x="633" y="205" width="14" height="12" fill="#c99668"/>
+    <ellipse cx="640" cy="196" rx="25" ry="29" fill="#d2a274"/>
+    <rect x="620" y="191" width="40" height="9" rx="4" fill="#161a18"/>
+    <rect x="636" y="193" width="8" height="3" fill="#161a18"/>
+    <ellipse cx="640" cy="181" rx="52" ry="9" fill="#141816"/>
+    <path d="M611 182 C612 160 668 160 669 182 Z" fill="#1c211d"/>
+    <rect x="614" y="173" width="52" height="7" fill="#3a3f38"/>
+    <path d="M620 166 C630 162 650 162 660 166" stroke="#3a3f38" stroke-width="2" fill="none" opacity="0.7"/>
+  </g>
+  <path d="M575 140 H705" stroke="#ffffff" stroke-width="2" opacity="0.2"/>
+</g>
+
+<!-- sconces -->
+<use href="#sconce" x="420" y="175"/>
+<use href="#sconce" x="860" y="175"/>
+
+<!-- doors on side walls -->
+<use href="#doorLeft"/>
+<use href="#doorLeft" transform="translate(1280,0) scale(-1,1)"/>
+
+<!-- desk shadow + chair -->
+<ellipse cx="640" cy="482" rx="165" ry="14" fill="#000000" opacity="0.28"/>
+<g>
+  <rect x="594" y="262" width="92" height="112" rx="28" fill="#3a2a20" stroke="#1b130d" stroke-width="3"/>
+  <rect x="605" y="272" width="70" height="84" rx="20" fill="#4b3527"/>
+  <path d="M612 283 C628 275 652 275 668 283" stroke="#6a4a35" stroke-width="3" fill="none" opacity="0.7"/>
+</g>
+
+<!-- desk -->
+<g>
+  <polygon points="510,352 770,352 792,366 488,366" fill="url(#woodTopGrad)" stroke="#1f140c" stroke-width="3" stroke-linejoin="round"/>
+  <polygon points="488,366 792,366 788,380 492,380" fill="#5a3819" stroke="#1f140c" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M520 357 H762" stroke="#c08a4c" stroke-width="2" opacity="0.55"/>
+  <rect x="502" y="380" width="76" height="98" fill="url(#woodGrad)" stroke="#1f140c" stroke-width="3"/>
+  <rect x="702" y="380" width="76" height="98" fill="url(#woodGrad)" stroke="#1f140c" stroke-width="3"/>
+  <rect x="578" y="392" width="124" height="84" fill="#2a1c12" stroke="#1f140c" stroke-width="2"/>
+  <g fill="#5a381d" stroke="#2a1a0e" stroke-width="2">
+    <rect x="510" y="387" width="60" height="24"/>
+    <rect x="510" y="416" width="60" height="24"/>
+    <rect x="510" y="445" width="60" height="24"/>
+    <rect x="710" y="387" width="60" height="24"/>
+    <rect x="710" y="416" width="60" height="24"/>
+    <rect x="710" y="445" width="60" height="24"/>
+  </g>
+  <g fill="url(#goldGrad)" stroke="#5e4218" stroke-width="1.2">
+    <rect x="532" y="397" width="16" height="5" rx="2"/>
+    <rect x="532" y="426" width="16" height="5" rx="2"/>
+    <rect x="532" y="455" width="16" height="5" rx="2"/>
+    <rect x="732" y="397" width="16" height="5" rx="2"/>
+    <rect x="732" y="426" width="16" height="5" rx="2"/>
+    <rect x="732" y="455" width="16" height="5" rx="2"/>
+  </g>
+  <rect x="503" y="478" width="16" height="8" fill="#1a120b"/>
+  <rect x="761" y="478" width="16" height="8" fill="#1a120b"/>
+</g>
+
+<!-- desk items -->
+<g>
+  <!-- glow + banker lamp -->
+  <circle cx="545" cy="318" r="72" fill="url(#lampGlow)"/>
+  <ellipse cx="545" cy="364" rx="26" ry="6" fill="url(#goldGrad)" stroke="#5e4218" stroke-width="2"/>
+  <path d="M545 362 V314" stroke="#b8862f" stroke-width="4" stroke-linecap="round"/>
+  <path d="M517 316 L573 316 L559 290 L531 290 Z" fill="url(#lampGrad)" stroke="#14351f" stroke-width="3" stroke-linejoin="round"/>
+  <ellipse cx="545" cy="316" rx="28" ry="5" fill="#ffe9a8" stroke="#14351f" stroke-width="1.5"/>
+  <path d="M536 300 H554" stroke="#7fc89a" stroke-width="2" opacity="0.6"/>
+  <!-- book stack -->
+  <rect x="610" y="345" width="56" height="7" fill="#3c4f78" stroke="#1c130c" stroke-width="1.5"/>
+  <rect x="614" y="338" width="48" height="7" fill="#8a3b2e" stroke="#1c130c" stroke-width="1.5"/>
+  <rect x="612" y="331" width="52" height="7" fill="#b9862f" stroke="#1c130c" stroke-width="1.5"/>
+  <!-- papers -->
+  <g transform="rotate(-4 690 352)">
+    <rect x="668" y="346" width="46" height="12" fill="#e8dcc0" stroke="#8a7a5a" stroke-width="1.5"/>
+    <path d="M676 350 H700 M676 353 H694" stroke="#9a8a68" stroke-width="1.5"/>
+  </g>
+  <rect x="700" y="351" width="42" height="12" fill="#efe5cc" stroke="#8a7a5a" stroke-width="1.5"/>
+  <circle cx="733" cy="356" r="4" fill="#a23a2a" opacity="0.8"/>
+  <!-- pen cup -->
+  <rect x="748" y="330" width="16" height="26" rx="3" fill="#3d4b55" stroke="#1a2024" stroke-width="2"/>
+  <path d="M752 330 V316 M756 330 V312 M760 330 V318" stroke="#d2a274" stroke-width="2" stroke-linecap="round"/>
+  <ellipse cx="756" cy="356" rx="10" ry="3" fill="#000000" opacity="0.2"/>
+</g>
+
+<!-- safe -->
+<g>
+  <ellipse cx="853" cy="483" rx="62" ry="10" fill="#000000" opacity="0.3"/>
+  <rect x="800" y="332" width="106" height="148" rx="10" fill="url(#steelGrad)" stroke="#1c1f22" stroke-width="3"/>
+  <rect x="808" y="340" width="90" height="132" rx="7" fill="url(#steelDoorGrad)" stroke="#23272b" stroke-width="2.5"/>
+  <rect x="814" y="346" width="78" height="120" rx="4" fill="none" stroke="#aab1b7" stroke-width="1.5" opacity="0.55"/>
+  <circle cx="853" cy="398" r="16" fill="#2f3337" stroke="#15181a" stroke-width="2.5"/>
+  <circle cx="853" cy="398" r="11" fill="url(#goldGrad)" stroke="#5e4218" stroke-width="1.5"/>
+  <circle cx="853" cy="398" r="5" fill="#1a1c1e"/>
+  <g stroke="#1a1c1e" stroke-width="2" stroke-linecap="round">
+    <path d="M853 384 V387"/><path d="M853 409 V412"/><path d="M839 398 H842"/><path d="M864 398 H867"/>
+  </g>
+  <rect x="847" y="428" width="12" height="32" rx="5" fill="url(#goldGrad)" stroke="#5e4218" stroke-width="2"/>
+  <circle cx="853" cy="444" r="4" fill="#7a5a22"/>
+  <g fill="#7b8288" stroke="#2a2e32" stroke-width="1.2">
+    <rect x="893" y="350" width="6" height="16" rx="2"/>
+    <rect x="893" y="400" width="6" height="16" rx="2"/>
+    <rect x="893" y="450" width="6" height="16" rx="2"/>
+  </g>
+  <g fill="#c2c8cd">
+    <circle cx="814" cy="348" r="2"/><circle cx="892" cy="348" r="2"/>
+    <circle cx="814" cy="464" r="2"/><circle cx="892" cy="464" r="2"/>
+  </g>
+  <rect x="808" y="480" width="18" height="8" rx="2" fill="#1c1f22"/>
+  <rect x="880" y="480" width="18" height="8" rx="2" fill="#1c1f22"/>
+</g>
+
+<!-- warm light pools and vignette -->
+<circle cx="640" cy="470" r="220" fill="url(#warmGlow)" opacity="0.35"/>
+<circle cx="545" cy="360" r="120" fill="url(#lampGlow)" opacity="0.45"/>
+<rect x="0" y="0" width="1280" height="720" fill="url(#vignette)"/>
+</svg>
