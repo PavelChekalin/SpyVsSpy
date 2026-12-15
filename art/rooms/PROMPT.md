@@ -1,0 +1,56 @@
+# Как генерировать фоны комнат
+
+Художник: модель `microsoft/mai-image-2.7-flash` через Pollinations (Nectar).
+Платный баланс пуст (402), бесплатная модель работает. Другая бесплатная модель
+`tongyi-mai/z-image-turbo` рисует больше как 3D-рендер — не подходит под мультяшный стиль.
+
+Модель возвращает квадрат 1024×1024, хотя в задании просят 16:9. После генерации
+обрезаем центральные 1024×576 (сверху 224 px, снизу 224 px) и растягиваем до 1280×720.
+Так потолок и лишний пол уходят, а вся мебель остаётся по краям.
+
+## Общее задание (однаковое для всех комнат — менять только описание комнаты)
+
+```
+Game background plate for a 2D cartoon stealth game, one room interior.
+STRICT SINGLE-POINT PERSPECTIVE: camera at standing eye height, looking straight at the far wall,
+vanishing point exactly at the center of the far wall, left and right walls recede symmetrically
+toward it, vertical edges stay vertical, no fisheye, no tilted camera, no wide-angle distortion,
+no isometric view. Cutaway view: the wall closest to the camera is removed so the room is visible,
+like a classic spy game, but modern clean cartoon art with thick clean outlines, flat warm colors
+and soft cel shading. Flat illustration, NOT a 3D render. 16:9 wide composition.
+ALL furniture ONLY along the left wall, the right wall and the far wall.
+The ENTIRE center and foreground floor must be completely EMPTY and unobstructed: no rug,
+no furniture, no boxes, no objects in the middle, because a character must run through it freely.
+No people, no characters, no text, no UI, no logos, no doors in the middle.
+```
+
+Negative prompt:
+```
+people, character, text, letters, UI, logo, clutter in center, furniture in middle of floor,
+tilted camera, fisheye, wide-angle distortion, isometric, top-down, 3d render
+```
+
+## Кабинет
+
+```
+Room: a study / home office. Walnut bookcases full of colorful books along the left and right walls,
+dark wooden desk against the far wall with a small green banker lamp, framed portrait above the desk,
+world map on the right wall, tall potted plant in the far left corner.
+Warm brown, green and gold palette.
+```
+Файл: `room-study-16x9.png`.
+
+## Гостиная
+
+```
+Room: a cozy living room. Soft blue sofa along the left wall, low TV cabinet against the far wall,
+brick fireplace with mantel on the right wall, floor lamp in the far right corner,
+two small framed pictures on the far wall. Teal, cream and warm wood palette.
+```
+Файл: `room-living-16x9.png`.
+
+## Правило для новых комнат
+
+Менять только строку `Room:` и палитру. Остальное дословно — иначе стиль разбежится.
+Мебель отдельными спрайтами с прозрачным фоном генерировать той же моделью, добавив
+`transparent=true` (у gpt-image поддерживается; у mai — проверить).
