@@ -1,0 +1,291 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<defs>
+  <clipPath id="floorClip">
+    <polygon points="300,470 980,470 1280,720 0,720"/>
+  </clipPath>
+  <clipPath id="bookcaseClip">
+    <polygon points="205,139.5 292,149.9 292,468.9 205,539.4"/>
+  </clipPath>
+  <clipPath id="mapClip">
+    <polygon points="992,155 1068,145 1068,359 992,331"/>
+  </clipPath>
+  <clipPath id="portraitClip">
+    <rect x="570" y="130" width="140" height="120"/>
+  </clipPath>
+  <filter id="wobble" x="-5%" y="-5%" width="110%" height="110%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.014" numOctaves="1" seed="4" result="noise"/>
+    <feDisplacementMap in="SourceGraphic" in2="noise" scale="3" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+
+  <g id="sconce">
+    <rect x="-7" y="22" width="14" height="30" rx="4" fill="#e7b23a" stroke="#1b120b" stroke-width="4"/>
+    <path d="M0 22V4" stroke="#1b120b" stroke-width="6" stroke-linecap="round"/>
+    <path d="M-22 0 L22 0 L14 -26 L-14 -26 Z" fill="#ffe7a0" stroke="#1b120b" stroke-width="5" stroke-linejoin="round"/>
+    <ellipse cx="0" cy="0" rx="22" ry="4" fill="#ffe7a0" stroke="#1b120b" stroke-width="4"/>
+    <rect x="-14" y="-29" width="28" height="5" rx="2" fill="#e7b23a" stroke="#1b120b" stroke-width="3"/>
+  </g>
+
+  <g id="doorLeft">
+    <polygon points="42,80 196,108.6 196,549.2 42,675" fill="#7d431b" stroke="#1b120b" stroke-width="6" stroke-linejoin="round"/>
+    <polygon points="55,121.7 185,137.2 185,535.2 55,634.7" fill="#c1732e" stroke="#1b120b" stroke-width="6" stroke-linejoin="round"/>
+    <polygon points="70,173.5 170,176.5 170,320.5 70,348.4" fill="#a15a24" stroke="#1b120b" stroke-width="4"/>
+    <polygon points="70,383.3 170,349.3 170,505.6 70,573.2" fill="#a15a24" stroke="#1b120b" stroke-width="4"/>
+    <circle cx="111" cy="396" r="6" fill="#ffd23e" stroke="#1b120b" stroke-width="3"/>
+    <rect x="64" y="470" width="8" height="24" rx="3" fill="#ffd23e" stroke="#1b120b" stroke-width="2.5"/>
+    <rect x="172" y="250" width="6" height="18" rx="2" fill="#e7b23a" stroke="#1b120b" stroke-width="2"/>
+    <rect x="172" y="480" width="6" height="18" rx="2" fill="#e7b23a" stroke="#1b120b" stroke-width="2"/>
+  </g>
+</defs>
+
+<g filter="url(#wobble)">
+  <rect x="-20" y="-20" width="1320" height="760" fill="#1b120b"/>
+
+  <!-- ceiling -->
+  <polygon points="0,0 300,90 980,90 1280,0" fill="#f0cf7a" stroke="#1b120b" stroke-width="6" stroke-linejoin="round"/>
+  <g stroke="#1b120b" stroke-width="4" opacity="0.5">
+    <path d="M0 30 H1280"/>
+    <path d="M0 60 H1280"/>
+  </g>
+
+  <!-- floor -->
+  <g clip-path="url(#floorClip)">
+    <rect x="0" y="470" width="1280" height="250" fill="#dd9445"/>
+    <g stroke="#a5642a" stroke-width="4" fill="none">
+      <path d="M300,470 L-307,720"/>
+      <path d="M380,470 L-84,720"/>
+      <path d="M460,470 L139,720"/>
+      <path d="M540,470 L362,720"/>
+      <path d="M620,470 L584,720"/>
+      <path d="M700,470 L807,720"/>
+      <path d="M780,470 L1030,720"/>
+      <path d="M860,470 L1253,720"/>
+      <path d="M940,470 L1476,720"/>
+    </g>
+    <g stroke="#a5642a" stroke-width="3" fill="none">
+      <path d="M294 495 H986"/>
+      <path d="M286 526 H994"/>
+      <path d="M276 563 H1004"/>
+      <path d="M264 607 H1016"/>
+      <path d="M248 660 H1032"/>
+    </g>
+  </g>
+
+  <!-- far wall -->
+  <rect x="300" y="90" width="680" height="380" fill="#f7e39d" stroke="#1b120b" stroke-width="6"/>
+  <rect x="300" y="458" width="680" height="12" fill="#c1732e" stroke="#1b120b" stroke-width="4"/>
+  <rect x="300" y="90" width="680" height="12" fill="#e0b95c" stroke="#1b120b" stroke-width="5"/>
+
+  <!-- left wall -->
+  <polygon points="0,0 300,90 300,470 0,720" fill="#edda8f" stroke="#1b120b" stroke-width="6" stroke-linejoin="round"/>
+  <polygon points="0,0 300,90 300,102 0,16" fill="#e0b95c" stroke="#1b120b" stroke-width="4"/>
+  <polygon points="0,696 300,458 300,470 0,720" fill="#c1732e" stroke="#1b120b" stroke-width="4"/>
+
+  <!-- right wall -->
+  <polygon points="1280,0 980,90 980,470 1280,720" fill="#edda8f" stroke="#1b120b" stroke-width="6" stroke-linejoin="round"/>
+  <polygon points="1280,0 980,90 980,102 1280,16" fill="#e0b95c" stroke="#1b120b" stroke-width="4"/>
+  <polygon points="1280,696 980,458 980,470 1280,720" fill="#c1732e" stroke="#1b120b" stroke-width="4"/>
+
+  <!-- left wall bookcase -->
+  <g>
+    <polygon points="205,139.5 292,149.9 292,468.9 205,539.4" fill="#a15f27" stroke="#1b120b" stroke-width="7" stroke-linejoin="round"/>
+    <polygon points="213,149 284,157 284,468 213,525" fill="#7d431b"/>
+    <g clip-path="url(#bookcaseClip)">
+      <!-- compartment 1 -->
+      <rect x="208" y="173" width="11" height="38" fill="#e04b3a" stroke="#1b120b" stroke-width="2.5"/>
+      <rect x="220" y="167" width="10" height="44" fill="#2fa4a0" stroke="#1b120b" stroke-width="2.5"/>
+      <rect x="231" y="175" width="8" height="36" fill="#f2c84b" stroke="#1b120b" stroke-width="2.5"/>
+      <rect x="240" y="169" width="14" height="42" fill="#3f86c9" stroke="#1b120b" stroke-width="2.5"/>
+      <rect x="255" y="171" width="8" height="40" fill="#e67e22" stroke="#1b120b" stroke-width="2.5"/>
+      <rect x="264" y="165" width="14" height="46" fill="#9b59b6" stroke="#1b120b" stroke-width="2.5"/>
+      <rect x="279" y="173" width="10" height="38" fill="#5fae4a" stroke="#1b120b" stroke-width="2.5"/>
+      <!-- compartment 2 -->
+      <rect x="208" y="237" width="10" height="44" fill="#3f86c9" stroke="#1b120b" stroke-width="2.5"/>
+      <rect x="219" y="240" width="10" height="40" fill="#f2c84b" stroke="#1b120b" stroke-width="2.5"/>
+      <rect x="230" y="229" width="10" height="48" fill="#e04b3a" stroke="#1b120b" stroke-width="2.5"/>
+      <rect x="241" y="233" width="9" height="42" fill="#2fa4a0" stroke="#1b120b" stroke-width="2.5"/>
+      <rect x="251" y="226" width="11" height="46" fill="#e67e22" stroke="#1b120b" stroke-width="2.5"/>
+      <rect x="263" y="230" width="11" height="40" fill="#9b59b6" stroke="#1b120b" stroke-width="2.5"/>
+      <rect x="275" y="223" width="13" height="44" fill="#5fae4a" stroke="#1b120b" stroke-width="2.5"/>
+      <!-- compartment 3 -->
+      <rect x="208" y="304" width="12" height="48" fill="#f2c84b" stroke="#1b120b" stroke-width="2.5"/>
+      <rect x="221" y="305" width="10" height="42" fill="#2fa4a0" stroke="#1b120b" stroke-width="2.5"/>
+      <rect x="232" y="293" width="10" height="50" fill="#e04b3a" stroke="#1b120b" stroke-width="2.5"/>
+      <rect x="243" y="295" width="10" height="44" fill="#3f86c9" stroke="#1b120b" stroke-width="2.5"/>
+      <rect x="254" y="288" width="12" height="46" fill="#e67e22" stroke="#1b120b" stroke-width="2.5"/>
+      <rect x="267" y="290" width="10" height="40" fill="#9b59b6" stroke="#1b120b" stroke-width="2.5"/>
+      <rect x="278" y="282" width="11" height="44" fill="#5fae4a" stroke="#1b120b" stroke-width="2.5"/>
+      <!-- compartment 4 -->
+      <rect x="208" y="370" width="12" height="52" fill="#2fa4a0" stroke="#1b120b" stroke-width="2.5"/>
+      <rect x="221" y="370" width="10" height="46" fill="#e04b3a" stroke="#1b120b" stroke-width="2.5"/>
+      <rect x="232" y="356" width="10" height="54" fill="#f2c84b" stroke="#1b120b" stroke-width="2.5"/>
+      <rect x="243" y="356" width="10" height="48" fill="#3f86c9" stroke="#1b120b" stroke-width="2.5"/>
+      <rect x="254" y="348" width="11" height="50" fill="#e67e22" stroke="#1b120b" stroke-width="2.5"/>
+      <rect x="266" y="347" width="11" height="44" fill="#9b59b6" stroke="#1b120b" stroke-width="2.5"/>
+      <rect x="278" y="336" width="11" height="48" fill="#5fae4a" stroke="#1b120b" stroke-width="2.5"/>
+      <!-- compartment 5 -->
+      <rect x="208" y="472" width="13" height="60" fill="#e04b3a" stroke="#1b120b" stroke-width="2.5"/>
+      <rect x="222" y="468" width="10" height="54" fill="#5fae4a" stroke="#1b120b" stroke-width="2.5"/>
+      <rect x="233" y="450" width="11" height="62" fill="#e67e22" stroke="#1b120b" stroke-width="2.5"/>
+      <rect x="245" y="447" width="10" height="56" fill="#3f86c9" stroke="#1b120b" stroke-width="2.5"/>
+      <rect x="256" y="435" width="12" height="58" fill="#f2c84b" stroke="#1b120b" stroke-width="2.5"/>
+      <rect x="269" y="434" width="10" height="50" fill="#9b59b6" stroke="#1b120b" stroke-width="2.5"/>
+      <rect x="280" y="420" width="10" height="54" fill="#2fa4a0" stroke="#1b120b" stroke-width="2.5"/>
+    </g>
+    <!-- shelves -->
+    <g stroke="#1b120b" stroke-width="11" stroke-linecap="round">
+      <path d="M205 211.5 L292 207.3"/>
+      <path d="M205 283.5 L292 264.7"/>
+      <path d="M205 355.4 L292 322.2"/>
+      <path d="M205 427.4 L292 379.6"/>
+    </g>
+    <g stroke="#e0a04e" stroke-width="5" stroke-linecap="round">
+      <path d="M205 211.5 L292 207.3"/>
+      <path d="M205 283.5 L292 264.7"/>
+      <path d="M205 355.4 L292 322.2"/>
+      <path d="M205 427.4 L292 379.6"/>
+    </g>
+  </g>
+
+  <!-- right wall map -->
+  <g>
+    <polygon points="982,146 1078,134 1078,370 982,340" fill="#eec24b" stroke="#1b120b" stroke-width="7" stroke-linejoin="round"/>
+    <polygon points="992,155 1068,145 1068,359 992,331" fill="#74c8d6" stroke="#1b120b" stroke-width="4"/>
+    <g clip-path="url(#mapClip)">
+      <path d="M998 180 C1010 172 1028 176 1034 190 C1038 200 1030 210 1022 214 C1014 222 1010 236 1004 240 C998 232 996 210 995 196 Z" fill="#7db83b" stroke="#1b120b" stroke-width="3"/>
+      <path d="M1022 242 C1030 244 1034 258 1030 272 C1028 288 1020 300 1014 308 C1008 298 1008 280 1012 266 C1014 256 1016 248 1022 242 Z" fill="#7db83b" stroke="#1b120b" stroke-width="3"/>
+      <path d="M1040 172 C1052 168 1064 172 1064 184 C1062 196 1048 198 1042 192 C1038 184 1038 178 1040 172 Z" fill="#7db83b" stroke="#1b120b" stroke-width="3"/>
+      <path d="M1046 204 C1058 202 1064 212 1062 226 C1060 244 1052 258 1046 266 C1040 252 1038 234 1040 220 Z" fill="#f2b33c" stroke="#1b120b" stroke-width="3"/>
+      <path d="M1058 176 C1072 170 1080 180 1076 194 C1072 204 1060 206 1054 198 C1050 190 1052 182 1058 176 Z" fill="#7db83b" stroke="#1b120b" stroke-width="3"/>
+      <ellipse cx="1058" cy="302" rx="12" ry="8" fill="#f2b33c" stroke="#1b120b" stroke-width="3"/>
+      <path d="M1000 214 C1020 230 1036 246 1050 262" stroke="#d8392f" stroke-width="3" stroke-dasharray="7 6" fill="none"/>
+      <circle cx="1050" cy="262" r="5" fill="#d8392f" stroke="#1b120b" stroke-width="2"/>
+    </g>
+  </g>
+
+  <!-- plant -->
+  <g>
+    <g fill="#58a83c" stroke="#1b120b" stroke-width="5" stroke-linejoin="round">
+      <path d="M360 424 C340 394 320 364 306 334 C330 344 352 376 360 424 Z"/>
+      <path d="M360 424 C344 384 332 344 332 304 C352 334 362 379 368 424 Z" fill="#3f8b2c"/>
+      <path d="M360 424 C360 379 364 334 374 292 C384 334 380 379 372 424 Z"/>
+      <path d="M360 424 C380 384 396 354 412 326 C402 366 385 398 368 424 Z" fill="#3f8b2c"/>
+      <path d="M360 424 C392 400 416 388 440 382 C420 406 392 418 366 428 Z"/>
+      <path d="M360 424 C330 404 300 396 276 394 C302 416 330 428 356 432 Z" fill="#3f8b2c"/>
+      <path d="M360 424 C352 398 348 374 350 350 C362 370 368 394 370 424 Z"/>
+    </g>
+    <path d="M324 420 H396 V432 H324 Z" fill="#d96f3a" stroke="#1b120b" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M330 432 H390 L382 484 H338 Z" fill="#cf6f39" stroke="#1b120b" stroke-width="5" stroke-linejoin="round"/>
+    <ellipse cx="360" cy="486" rx="30" ry="6" fill="#1b120b" opacity="0.18"/>
+  </g>
+
+  <!-- portrait: simpsons-style spy -->
+  <g transform="translate(0,-10)">
+    <rect x="560" y="120" width="160" height="140" fill="#eec24b" stroke="#1b120b" stroke-width="7"/>
+    <rect x="570" y="130" width="140" height="120" fill="#6cc0c8" stroke="#1b120b" stroke-width="4"/>
+    <g clip-path="url(#portraitClip)">
+      <path d="M585 250 C588 226 612 212 630 208 L640 228 L650 208 C668 212 692 226 695 250 Z" fill="#2a2420" stroke="#1b120b" stroke-width="4"/>
+      <path d="M630 209 L640 232 L650 209 Z" fill="#fff6e0" stroke="#1b120b" stroke-width="3"/>
+      <path d="M638 212 L642 212 L644 232 L640 241 L636 232 Z" fill="#d8392f" stroke="#1b120b" stroke-width="2.5"/>
+      <rect x="631" y="203" width="18" height="12" fill="#ffc926" stroke="#1b120b" stroke-width="3"/>
+      <ellipse cx="640" cy="198" rx="29" ry="30" fill="#ffd02e" stroke="#1b120b" stroke-width="4"/>
+      <ellipse cx="627" cy="193" rx="11" ry="14" fill="#ffffff" stroke="#1b120b" stroke-width="3"/>
+      <ellipse cx="653" cy="193" rx="11" ry="14" fill="#ffffff" stroke="#1b120b" stroke-width="3"/>
+      <circle cx="628" cy="194" r="3.5" fill="#1b120b"/>
+      <circle cx="654" cy="194" r="3.5" fill="#1b120b"/>
+      <path d="M640 196 C647 200 647 208 641 212" fill="none" stroke="#1b120b" stroke-width="3" stroke-linecap="round"/>
+      <path d="M630 216 C636 222 646 222 652 216" fill="none" stroke="#1b120b" stroke-width="3" stroke-linecap="round"/>
+      <ellipse cx="611" cy="201" rx="4" ry="8" fill="#ffd02e" stroke="#1b120b" stroke-width="3"/>
+      <ellipse cx="669" cy="201" rx="4" ry="8" fill="#ffd02e" stroke="#1b120b" stroke-width="3"/>
+      <ellipse cx="640" cy="179" rx="54" ry="10" fill="#3b2e25" stroke="#1b120b" stroke-width="4"/>
+      <path d="M611 180 C612 154 668 154 669 180 Z" fill="#3b2e25" stroke="#1b120b" stroke-width="4"/>
+      <rect x="614" y="171" width="52" height="7" fill="#7a5a34" stroke="#1b120b" stroke-width="2.5"/>
+    </g>
+  </g>
+
+  <!-- sconces -->
+  <use href="#sconce" x="420" y="175"/>
+  <use href="#sconce" x="860" y="175"/>
+
+  <!-- doors -->
+  <use href="#doorLeft"/>
+  <use href="#doorLeft" transform="translate(1280,0) scale(-1,1)"/>
+
+  <!-- desk shadow + purple chair -->
+  <ellipse cx="640" cy="482" rx="165" ry="13" fill="#1b120b" opacity="0.16"/>
+  <g>
+    <rect x="594" y="262" width="92" height="112" rx="28" fill="#7b5aa6" stroke="#1b120b" stroke-width="6"/>
+    <rect x="605" y="272" width="70" height="84" rx="20" fill="#9c7cc2" stroke="#1b120b" stroke-width="3"/>
+  </g>
+
+  <!-- desk -->
+  <g>
+    <polygon points="510,352 770,352 792,366 488,366" fill="#dd8f3f" stroke="#1b120b" stroke-width="6" stroke-linejoin="round"/>
+    <polygon points="488,366 792,366 788,380 492,380" fill="#b4662a" stroke="#1b120b" stroke-width="6" stroke-linejoin="round"/>
+    <rect x="502" y="380" width="76" height="98" fill="#b4662a" stroke="#1b120b" stroke-width="6"/>
+    <rect x="702" y="380" width="76" height="98" fill="#b4662a" stroke="#1b120b" stroke-width="6"/>
+    <rect x="578" y="392" width="124" height="84" fill="#5b3317" stroke="#1b120b" stroke-width="5"/>
+    <g fill="#a1591f" stroke="#1b120b" stroke-width="3.5">
+      <rect x="510" y="387" width="60" height="24"/>
+      <rect x="510" y="416" width="60" height="24"/>
+      <rect x="510" y="445" width="60" height="24"/>
+      <rect x="710" y="387" width="60" height="24"/>
+      <rect x="710" y="416" width="60" height="24"/>
+      <rect x="710" y="445" width="60" height="24"/>
+    </g>
+    <g fill="#ffd23e" stroke="#1b120b" stroke-width="2.5">
+      <rect x="532" y="397" width="16" height="5" rx="2"/>
+      <rect x="532" y="426" width="16" height="5" rx="2"/>
+      <rect x="532" y="455" width="16" height="5" rx="2"/>
+      <rect x="732" y="397" width="16" height="5" rx="2"/>
+      <rect x="732" y="426" width="16" height="5" rx="2"/>
+      <rect x="732" y="455" width="16" height="5" rx="2"/>
+    </g>
+    <rect x="503" y="478" width="16" height="8" fill="#1b120b"/>
+    <rect x="761" y="478" width="16" height="8" fill="#1b120b"/>
+  </g>
+
+  <!-- desk items -->
+  <g>
+    <polygon points="517,316 573,316 559,290 531,290" fill="#fff2b0" opacity="0.45" stroke="none"/>
+    <ellipse cx="545" cy="364" rx="26" ry="6" fill="#f2c84b" stroke="#1b120b" stroke-width="4"/>
+    <path d="M545 362 V314" stroke="#1b120b" stroke-width="7" stroke-linecap="round"/>
+    <path d="M545 361 V315" stroke="#f2c84b" stroke-width="3"/>
+    <path d="M517 316 L573 316 L559 290 L531 290 Z" fill="#3f9c4c" stroke="#1b120b" stroke-width="6" stroke-linejoin="round"/>
+    <ellipse cx="545" cy="316" rx="28" ry="5" fill="#ffe787" stroke="#1b120b" stroke-width="4"/>
+    <!-- books -->
+    <rect x="610" y="345" width="56" height="7" fill="#3f86c9" stroke="#1b120b" stroke-width="2.5"/>
+    <rect x="614" y="338" width="48" height="7" fill="#e04b3a" stroke="#1b120b" stroke-width="2.5"/>
+    <rect x="612" y="331" width="52" height="7" fill="#f2c84b" stroke="#1b120b" stroke-width="2.5"/>
+    <!-- papers -->
+    <g transform="rotate(-4 690 352)">
+      <rect x="668" y="346" width="46" height="12" fill="#fff3c9" stroke="#1b120b" stroke-width="2.5"/>
+      <path d="M676 350 H700 M676 353 H694" stroke="#b59a56" stroke-width="2"/>
+    </g>
+    <rect x="700" y="351" width="42" height="12" fill="#fff3c9" stroke="#1b120b" stroke-width="2.5"/>
+    <circle cx="733" cy="356" r="4" fill="#d8392f"/>
+    <!-- pen cup -->
+    <rect x="748" y="330" width="16" height="26" rx="3" fill="#476676" stroke="#1b120b" stroke-width="3"/>
+    <path d="M752 330 V316 M756 330 V312 M760 330 V318" stroke="#1b120b" stroke-width="4" stroke-linecap="round"/>
+    <path d="M752 330 V317 M756 330 V313 M760 330 V319" stroke="#f2c84b" stroke-width="2" stroke-linecap="round"/>
+  </g>
+
+  <!-- safe -->
+  <g>
+    <ellipse cx="853" cy="484" rx="62" ry="9" fill="#1b120b" opacity="0.18"/>
+    <rect x="800" y="332" width="106" height="148" rx="10" fill="#8aa4b4" stroke="#1b120b" stroke-width="7"/>
+    <rect x="808" y="340" width="90" height="132" rx="7" fill="#9fbccb" stroke="#1b120b" stroke-width="5"/>
+    <circle cx="853" cy="398" r="16" fill="#3a3733" stroke="#1b120b" stroke-width="4"/>
+    <circle cx="853" cy="398" r="11" fill="#ffd23e" stroke="#1b120b" stroke-width="3"/>
+    <circle cx="853" cy="398" r="5" fill="#1b120b"/>
+    <rect x="847" y="428" width="12" height="32" rx="5" fill="#ffd23e" stroke="#1b120b" stroke-width="3"/>
+    <circle cx="853" cy="444" r="4" fill="#b1841f"/>
+    <g fill="#566570" stroke="#1b120b" stroke-width="2.5">
+      <rect x="893" y="350" width="6" height="16" rx="2"/>
+      <rect x="893" y="400" width="6" height="16" rx="2"/>
+      <rect x="893" y="450" width="6" height="16" rx="2"/>
+    </g>
+    <rect x="808" y="480" width="18" height="8" rx="2" fill="#1b120b"/>
+    <rect x="880" y="480" width="18" height="8" rx="2" fill="#1b120b"/>
+  </g>
+</g>
+</svg>
