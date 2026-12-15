@@ -18,16 +18,21 @@ toward it, vertical edges stay vertical, no fisheye, no tilted camera, no wide-a
 no isometric view. Cutaway view: the wall closest to the camera is removed so the room is visible,
 like a classic spy game, but modern clean cartoon art with thick clean outlines, flat warm colors
 and soft cel shading. Flat illustration, NOT a 3D render. 16:9 wide composition.
+THERE MUST BE 2 OR 3 DOORS: closed wooden doors built INTO the left and right side walls,
+placed closer to the camera/front edges of those walls. If a third door appears, put it on the far
+wall offset to one side, NEVER in the center of the far wall. Doors are part of the wall, not
+freestanding, and they do not block the floor.
 ALL furniture ONLY along the left wall, the right wall and the far wall.
 The ENTIRE center and foreground floor must be completely EMPTY and unobstructed: no rug,
 no furniture, no boxes, no objects in the middle, because a character must run through it freely.
-No people, no characters, no text, no UI, no logos, no doors in the middle.
+No people, no characters, no text, no UI, no logos.
 ```
 
 Negative prompt:
 ```
 people, character, text, letters, UI, logo, clutter in center, furniture in middle of floor,
-tilted camera, fisheye, wide-angle distortion, isometric, top-down, 3d render
+door in the center of the far wall, tilted camera, fisheye, wide-angle distortion, isometric,
+top-down, 3d render
 ```
 
 ## Кабинет
@@ -38,7 +43,7 @@ dark wooden desk against the far wall with a small green banker lamp, framed por
 world map on the right wall, tall potted plant in the far left corner.
 Warm brown, green and gold palette.
 ```
-Файл: `room-study-16x9.png`.
+Файл: `room-study-doors-16x9.png` (старый вариант без дверей — `room-study-16x9.png`).
 
 ## Гостиная
 
@@ -47,10 +52,11 @@ Room: a cozy living room. Soft blue sofa along the left wall, low TV cabinet aga
 brick fireplace with mantel on the right wall, floor lamp in the far right corner,
 two small framed pictures on the far wall. Teal, cream and warm wood palette.
 ```
-Файл: `room-living-16x9.png`.
+Файл: `room-living-doors-16x9.png` (старый вариант без дверей — `room-living-16x9.png`).
 
 ## Правило для новых комнат
 
 Менять только строку `Room:` и палитру. Остальное дословно — иначе стиль разбежится.
+В каждой комнате 2–3 двери-перехода в боковых стенах, центр пола свободен.
 Мебель отдельными спрайтами с прозрачным фоном генерировать той же моделью, добавив
 `transparent=true` (у gpt-image поддерживается; у mai — проверить).
