@@ -54,6 +54,18 @@ two small framed pictures on the far wall. Teal, cream and warm wood palette.
 ```
 Файл: `room-living-doors-16x9.png` (старый вариант без дверей — `room-living-16x9.png`).
 
+## Кухня
+
+```
+Room: a cozy home kitchen. Light cream wooden cabinets with a sink built into the left wall,
+a small window above the sink, a stove with oven and a simple range hood against the far wall,
+a tall cream refrigerator in the far right corner, open wooden shelves with plates, cups and jars
+on the right wall. NO kitchen island, NO table, NO chairs anywhere in the middle.
+Warm cream, soft yellow and light wood palette, simple warm tiled floor.
+```
+Файл: `room-kitchen-16x9.png`. У этой генерации по краям вышли белые полоски — обрезал
+источник прямоугольником `(40, 246, 944, 531)` перед растяжением до 1280×720.
+
 ## Правило для новых комнат
 
 Менять только строку `Room:` и палитру. Остальное дословно — иначе стиль разбежится.
